@@ -1,0 +1,11 @@
+
+pandas
+torch
+transformers
+datasets
+scikit-learn
+evaluate
+accelerate
+streamlit
+pypdf
+python-docx
